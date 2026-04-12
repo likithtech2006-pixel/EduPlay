@@ -1,0 +1,28 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.outside{
+    height: 700px;  
+    width: 700px;
+    border: 4px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.inside{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    margin-top: 20px;
+    font-size: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inside:hover{
+    background-color: aquamarine;
+    opacity: 5px;
+}
